@@ -1,0 +1,14 @@
+{
+  "name": "Life Admin Assistant",
+  "description": "An intelligent life organizer that manages bills, documents, and tasks to reduce mental load.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered reminders",
+    "Bill tracking",
+    "Secure document vault",
+    "Task breakdown systems"
+  ]
+}
